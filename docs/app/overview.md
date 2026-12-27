@@ -6,15 +6,17 @@ slug: /app/overview
 
 # App Overview
 
-FYNX Finance World is a trading + investing operating system.
+FYNX Finance World helps independent traders check reporting, plan risk and review past decisions. The tools support research and planning. They cannot place trades.
+
+[Open the web workspace](https://fynxnews.com/home) or [check iPhone availability and existing-user help](https://fynxnews.com/apps#iphone). Both links open FYNX News.
 
 ## Core modules
-- **Dashboard** — overview, stats, quick actions
-- **Trader Journal** — log trades, track performance, patterns
-- **Calculators** — risk, position sizing, ATR tools
-- **News** — market headlines and key events
-- **Calendar** — macro events, reminders, sessions
-- **Profile & Settings** — account, preferences, security
+- **[Dashboard](https://fynxnews.com/home)** — overview, stats, quick actions
+- **[Trader Journal](https://fynxnews.com/journal)** — log trades, track performance, patterns
+- **[Calculators](https://fynxnews.com/calculator)** — risk, position sizing, ATR tools
+- **[News](https://fynxnews.com/news)** — market headlines and key events
+- **[Calendar](https://fynxnews.com/calendar)** — macro events, reminders, sessions
+- **[Profile & Settings](https://fynxnews.com/profile)** — account, preferences, security
 
 ## Design principle
 Fast, clean, minimal. Built for daily use.

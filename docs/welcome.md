@@ -8,18 +8,19 @@ slug: /
 
 Welcome to the official documentation for **FYNX Finance World**.
 
-This documentation covers:
+Use these guides to find the app, tools and product plans. The workspace and support links open FYNX News. The developer reference opens FYNX Finance World. GitHub hosts the public documentation source.
+
 - FYNX App features (Journal, Calculators, News, Calendar, Profile)
 - Web dashboard experience
 - FYNX AI capabilities and limits
-- Security + privacy model
+- [Security](https://fynxnews.com/security) and [privacy](https://fynxnews.com/privacy)
 - Roadmap and changelog
 
 ## Get started
 - Read the [FYNX app overview](./app/overview.md).
-- Open the [public trading tools and lessons](https://www.fynxfinanceworld.com/explore.html).
-- Read the [FYNX API documentation](https://www.fynxfinanceworld.com/api/docs.html).
-- Explore the [development focus](./roadmap/now.md) and [public roadmap](https://roadmap.fynxfinanceworld.com/).
+- Open the [public trading tools and lessons](https://fynxnews.com/explore).
+- Read the [FYNX API documentation](https://www.fynxfinanceworld.com/api/docs).
+- Explore the [development focus](./roadmap/now.md) and [public roadmap](https://roadmap.fynxnews.com/).
 
 ## About FYNX
-FYNX was started by [Elham Amini](https://www.fynxfinanceworld.com/founder.html) to help retail traders. Read the [company story and plan](https://www.fynxfinanceworld.com/about.html).
+FYNX was started by [Elham Amini](https://fynxnews.com/founder) to help retail traders. Read the [company story and plan](https://fynxnews.com/about).

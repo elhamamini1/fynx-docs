@@ -3,12 +3,13 @@
 const config = {
   title: "FYNX Docs",
   tagline: "FYNX Finance World Documentation",
-  favicon: "img/favicon.ico",
+  favicon: "img/favicon-32x32.png",
 
-  url: "https://ea-la.github.io",
+  url: "https://elhamamini1.github.io",
+  trailingSlash: true,
   baseUrl: "/fynx-docs/",
 
-  organizationName: "EA-LA",
+  organizationName: "elhamamini1",
   projectName: "fynx-docs",
 
   onBrokenLinks: "throw",
@@ -38,12 +39,14 @@ const config = {
   ],
 
   themeConfig: {
-    metadata: [{name:"description",content:"FYNX documentation: app features, trading tools, developer resources and product direction."}],
     navbar: {
       title: "FYNX Docs",
       items: [
+        { to: "/", label: "Documentation", position: "left" },
+        { href: "https://fynxnews.com/home", label: "FYNX workspace", position: "right" },
+        { href: "https://fynxnews.com/contact", label: "Contact FYNX", position: "right" },
         {
-          href: "https://github.com/EA-LA/fynx-docs",
+          href: "https://github.com/elhamamini1/fynx-docs",
           label: "GitHub",
           position: "right",
         },

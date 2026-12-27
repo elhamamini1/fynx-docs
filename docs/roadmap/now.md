@@ -6,6 +6,8 @@ slug: /roadmap/now
 
 # Roadmap — Now
 
+For availability and milestones, visit the [FYNX public roadmap](https://roadmap.fynxnews.com/). These development priorities carry no guaranteed release date.
+
 ## Current focus
 - Stabilize core app experience
 - Improve performance and UI polish
@@ -13,5 +15,8 @@ slug: /roadmap/now
 - Expand Journal analytics and stats
 
 ## Shipping next
+
+Planned work includes the following improvements.
+
 - More settings pages
 - Better onboarding + docs linking
